@@ -1,0 +1,146 @@
+{
+  "status": "zebra_found",
+  "patient_id": "a1b2c3d4-0001-4000-8000-000000000001",
+  "patient_name": "Priya Sharma",
+  "total_visits": 6,
+  "symptoms_found": [
+    "fatigue", "chronic pain", "joint hypermobility", "subluxation",
+    "translucent skin", "easy bruising", "orthostatic intolerance",
+    "dizziness", "brain fog", "GI dysfunction", "IBS-like symptoms",
+    "Beighton score 7/9", "high-arched palate", "skin hyperextensibility",
+    "muscle weakness", "headache", "anxiety", "insomnia"
+  ],
+  "analysis_timestamp": "2025-07-21T10:30:00Z",
+  "top_matches": [
+    {
+      "disease": "Hypermobile Ehlers-Danlos Syndrome",
+      "orphacode": "ORPHA:285",
+      "confidence": 81,
+      "matching_symptoms": [
+        "joint hypermobility", "subluxation", "translucent skin",
+        "easy bruising", "chronic pain", "fatigue", "Beighton score 7/9",
+        "skin hyperextensibility", "high-arched palate"
+      ],
+      "total_patient_symptoms": 18,
+      "url": "https://www.orpha.net/en/disease/detail/285"
+    },
+    {
+      "disease": "Postural Orthostatic Tachycardia Syndrome",
+      "orphacode": "ORPHA:90340",
+      "confidence": 67,
+      "matching_symptoms": [
+        "orthostatic intolerance", "dizziness", "fatigue",
+        "brain fog", "headache", "GI dysfunction"
+      ],
+      "total_patient_symptoms": 18,
+      "url": "https://www.orpha.net/en/disease/detail/90340"
+    },
+    {
+      "disease": "Marfan Syndrome",
+      "orphacode": "ORPHA:558",
+      "confidence": 34,
+      "matching_symptoms": [
+        "joint hypermobility", "high-arched palate",
+        "translucent skin", "fatigue"
+      ],
+      "total_patient_symptoms": 18,
+      "url": "https://www.orpha.net/en/disease/detail/558"
+    }
+  ],
+  "missed_clue_timeline": [
+    {
+      "visit_number": 1,
+      "visit_date": "2022-01-15",
+      "diagnosis_given": "Stress / Anxiety",
+      "was_diagnosable": true,
+      "missed_clues": [
+        "Joint hypermobility noted but not investigated",
+        "Beighton score not performed despite flexible joints",
+        "Chronic fatigue attributed solely to stress"
+      ],
+      "confidence": 45,
+      "reason": "Hypermobility and fatigue present but not connected to a connective tissue pattern.",
+      "is_first_diagnosable": true
+    },
+    {
+      "visit_number": 2,
+      "visit_date": "2022-08-20",
+      "diagnosis_given": "Irritable Bowel Syndrome (IBS)",
+      "was_diagnosable": true,
+      "missed_clues": [
+        "GI dysfunction + joint pain + fatigue = EDS triad",
+        "Orthostatic symptoms noted but not connected"
+      ],
+      "confidence": 62,
+      "reason": "GI dysfunction plus joint hypermobility should have triggered EDS screening. Three cardinal symptoms now documented.",
+      "is_first_diagnosable": false
+    },
+    {
+      "visit_number": 3,
+      "visit_date": "2023-03-10",
+      "diagnosis_given": "Generalized Anxiety Disorder",
+      "was_diagnosable": true,
+      "missed_clues": [
+        "Brain fog attributed to anxiety — EDS neurological feature",
+        "All 4 diagnostic criteria now met"
+      ],
+      "confidence": 78,
+      "reason": "Orthostatic intolerance with hypermobility is a classic EDS-POTS presentation. Anxiety diagnosis masked the connective tissue picture.",
+      "is_first_diagnosable": false
+    },
+    {
+      "visit_number": 4,
+      "visit_date": "2023-09-22",
+      "diagnosis_given": "Chronic Pain Syndrome",
+      "was_diagnosable": true,
+      "missed_clues": [
+        "Chronic pain is a symptom of EDS, not a standalone diagnosis",
+        "Subluxation history not followed up"
+      ],
+      "confidence": 88,
+      "reason": "Subluxations plus chronic pain and hypermobility strongly suggest hEDS. Diagnosis should have been made here.",
+      "is_first_diagnosable": false
+    },
+    {
+      "visit_number": 5,
+      "visit_date": "2024-02-14",
+      "diagnosis_given": "Fibromyalgia",
+      "was_diagnosable": true,
+      "missed_clues": [
+        "Fibromyalgia and hEDS overlap — should have triggered genetic referral",
+        "Hyperextensibility documented but not acted on"
+      ],
+      "confidence": 94,
+      "reason": "Multiple EDS criteria present. Fibromyalgia in a young woman with joint hypermobility is a classic missed EDS presentation.",
+      "is_first_diagnosable": false
+    },
+    {
+      "visit_number": 6,
+      "visit_date": "2026-02-19",
+      "diagnosis_given": "PENDING — Phoenix Guardian Analysis",
+      "was_diagnosable": true,
+      "missed_clues": [],
+      "confidence": 81,
+      "reason": "Hypermobile EDS detected by Phoenix Guardian ZebraHunter in 0.2 seconds.",
+      "is_first_diagnosable": false
+    }
+  ],
+  "years_lost": 3.1,
+  "first_diagnosable_visit": {
+    "visit_number": 1,
+    "visit_date": "2022-01-15",
+    "diagnosis_given": "Stress / Anxiety",
+    "was_diagnosable": true,
+    "missed_clues": [
+      "Joint hypermobility noted but not investigated",
+      "Beighton score not performed despite flexible joints",
+      "Chronic fatigue attributed solely to stress"
+    ],
+    "confidence": 45,
+    "reason": "Hypermobility and fatigue present but not connected to a connective tissue pattern.",
+    "is_first_diagnosable": true
+  },
+  "recommendation": "Refer to Geneticist or Rheumatologist specializing in connective tissue disorders. Perform formal Beighton score assessment and apply 2017 hEDS diagnostic criteria. Order echocardiogram to rule out vascular involvement. Consider tilt-table test for concurrent POTS evaluation. Initiate physical therapy focused on joint stabilization rather than hypermobility stretching.",
+  "ghost_protocol": null,
+  "analysis_time_seconds": 4.8
+}
